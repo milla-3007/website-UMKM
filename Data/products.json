@@ -1,0 +1,284 @@
+
+[
+  {
+    "id": "rose-latte",
+    "name": "Rose Latte",
+    "category": "Minuman Kopi",
+    "price": 35000,
+    "stock": 7,
+    "featured": true,
+    "description": "Perpaduan espresso, susu creamy, dan sirup mawar yang harum.",
+    "image": "assets/images/coffeRose.jpg"
+    
+  },
+  {
+    "id": "cold-brew-aren",
+    "name": "Cold Brew Aren",
+    "category": "Minuman Kopi",
+    "price": 23000,
+    "stock": 0,
+    "featured": false,
+    "description": "Minuman kopi dingin dengan manis aren yang seimbang.",
+    "image": "assets/images/ColdBrewAren.jpg"
+  },
+  {
+    "id": "caramel-macchiato",
+    "name": "Caramel Macchiato",
+    "category": "Minuman Kopi",
+    "price": 32000,
+    "stock": 5,
+    "featured": false,
+    "description": "Perpaduan espresso dan susu dengan tambahan karamel yang manis dan beraroma khas.",
+    "image": "assets/images/CaramelMacchiato.jpg"
+  },
+  {
+    "id": "vanilla-latte",
+    "name": "Vanilla Latte",
+    "category": "Minuman Kopi",
+    "price": 28000,
+    "stock": 5,
+    "featured": false,
+    "description": "Espresso yang dipadukan dengan susu lembut dan sentuhan vanilla yang manis serta harum.",
+    "image": "assets/images/VanillaLatte.jpg"
+  },
+  {
+    "id": "hazelnut-latte",
+    "name": "Hazelnut Latte",
+    "category": "Minuman Kopi",
+    "price": 30000,
+    "stock": 5,
+    "featured": false,
+    "description": "Kopi latte dengan sentuhan rasa kacang hazelnut yang gurih dan manis.",
+    "image": "assets/images/HazelnalLatte.jpg"
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "category": "Minuman Kopi",
+    "price": 27000,
+    "stock": 10,
+    "featured": false,
+    "description": "Minuman matcha dengan campuran susu creamy yang menghasilkan rasa khas teh hijau.",
+    "image": "assets/images/MatchaLatte.jpg"
+  },
+  {
+    "id": "americano",
+    "name": "Americano",
+    "category": "Minuman Kopi",
+    "price": 20000,
+    "stock": 9,
+    "featured": false,
+    "description": "Espresso yang dicampur air panas sehingga menghasilkan kopi dengan rasa kuat dan tanpa susu.",
+    "image": "assets/images/Americano.jpg"
+  },
+  {
+    "id": "rose-tea",
+    "name": "Rose Tea",
+    "category": "Minuman Non-kopi",
+    "price": 22000,
+    "stock": 9,
+    "featured": false,
+    "description": "Teh dengan aroma bunga mawar yang harum dan cita rasa ringan untuk menemani waktu santai.",
+    "image": "assets/images/RoseTea.jpg"
+  },
+  {
+    "id": "thai-tea",
+    "name": "Thai Tea",
+    "category": "Minuman Non-kopi",
+    "price": 20000,
+    "stock": 5,
+    "featured": false,
+    "description": "Teh khas Thailand dengan campuran susu yang menghasilkan rasa manis dan creamy.",
+    "image": "assets/images/ThaiTea.jpg"
+  },
+  {
+    "id": "chocolate-cream",
+    "name": "Chocolate Cream",
+    "category": "Minuman Non-kopi",
+    "price": 25000,
+    "stock": 11,
+    "featured": false,
+    "description": "Minuman cokelat dengan tekstur creamy dan rasa cokelat yang manis serta lembut.",
+    "image": "assets/images/chocolateCream.jpg"
+  },
+  {
+    "id": "strawberry-milk",
+    "name": "Strawberry Milk",
+    "category": "Minuman Non-kopi",
+    "price": 24000,
+    "stock": 8,
+    "featured": false,
+    "description": "Perpaduan susu dan strawberry yang menghasilkan rasa manis dengan sentuhan buah yang menyegarkan.",
+    "image": "assets/images/strawberryMilk.jpg"
+  },
+  {
+    "id": "lemon-tea",
+    "name": "Lemon Tea",
+    "category": "Minuman Non-kopi",
+    "price": 18000,
+    "stock": 5,
+    "featured": false,
+    "description": "Teh dengan tambahan lemon yang menghadirkan perpaduan rasa segar, sedikit asam, dan manis.",
+    "image": "assets/images/LemonTea.jpg"
+  },
+  {
+    "id": "bruschetta",
+    "name": "Bruschetta",
+    "category": "Makanan Kontinental",
+    "jenis": "Appetizer",
+    "price": 25000,
+    "stock": 5,
+    "featured": false,
+    "description": "Roti panggang renyah dengan topping gurih dan segar yang cocok disajikan sebagai hidangan pembuka.",
+    "image": "assets/images/Bruschetta.jpg"
+  },
+  {
+    "id": "cream-soup",
+    "name": "Cream Soup",
+    "category": "Makanan Kontinental",
+    "jenis": "Appetizer",
+    "price": 23000,
+    "stock": 6,
+    "featured": false,
+    "description": "Sup bertekstur lembut dan creamy dengan cita rasa gurih yang cocok dinikmati sebelum hidangan utama.",
+    "image": "assets/images/Cream-Soup.jpg"
+  },
+  {
+    "id": "garlic-bread",
+    "name": "Garlic Bread",
+    "category": "Makanan Kontinental",
+    "jenis": "Appetizer",
+    "price": 20000,
+    "stock": 0,
+    "featured": false,
+    "description": "Potongan roti panggang dengan olesan bawang putih yang memberikan aroma harum dan rasa gurih.",
+    "image": "assets/images/garlicBread.jpg"
+  },
+  {
+    "id": "chicken-maryland",
+    "name": "Chicken Maryland",
+    "category": "Makanan Kontinental",
+    "jenis": "Main Course",
+    "price": 34000,
+    "stock": 12,
+    "featured": false,
+    "description": "Hidangan kontinental, terbuat dari ayam yang disajikan dengan Saus Béchamel.",
+    "image": "assets/images/ChikenMaryland.png"
+  },
+  {
+    "id": "beef-steak",
+    "name": "Beef Steak",
+    "category": "Makanan Kontinental",
+    "jenis": "Main Course",
+    "price": 48000,
+    "stock": 5,
+    "featured": false,
+    "description": "Potongan daging sapi yang disajikan dengan saus gurih sebagai hidangan utama.",
+    "image": "assets/images/Beef Steak.png"
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti Bolognese",
+    "category": "Makanan Kontinental",
+    "jenis": "Main Course",
+    "price": 32000,
+    "stock": 5,
+    "featured": false,
+    "description": "Pasta spaghetti dengan saus bolognese berbahan dasar tomat dan daging yang bercita rasa gurih.",
+    "image": "assets/images/Spageti.png"
+  },
+  {
+    "id": "fish-and-chips",
+    "name": "Fish and Chips",
+    "category": "Makanan Kontinental",
+    "jenis": "Main Course",
+    "price": 35000,
+    "stock": 8,
+    "featured": false,
+    "description": "Ikan berbalut tepung renyah yang disajikan bersama kentang goreng sebagai hidangan utama.",
+    "image": "assets/images/FishandChips.jpg"
+  },
+  {
+    "id": "rose-cheesecake",
+    "name": "Rose Cheesecake",
+    "category": "Makanan Kontinental",
+    "jenis": "Dessert",
+    "price": 27000,
+    "stock": 1,
+    "featured": false,
+    "description": "Kue keju bertekstur lembut dan creamy dengan sentuhan aroma mawar.",
+    "image": "assets/images/CheesecakeRose.png"
+  },
+  {
+    "id": "chocolate-brownies",
+    "name": "Chocolate Brownies",
+    "category": "Makanan Kontinental",
+    "jenis": "Dessert",
+    "price": 24000,
+    "stock": 11,
+    "featured": false,
+    "description": "Brownies cokelat dengan tekstur padat dan lembut serta rasa cokelat yang kaya.",
+    "image": "assets/images/chocolateBrownis.png"
+  },
+  {
+    "id": "panna-cotta",
+    "name": "Panna Cotta",
+    "category": "Makanan Kontinental",
+    "jenis": "Dessert",
+    "price": 25000,
+    "stock": 0,
+    "featured": false,
+    "description": "Hidangan penutup khas Italia dengan tekstur lembut, halus, dan rasa manis yang ringan.",
+    "image": "assets/images/pannaCotta.jpg"
+  },
+  {
+    "id": "soto-tauto-pekalongan",
+    "name": "Soto Tauto Pekalongan",
+    "category": "Menu Lokal Nusantara",
+    "price": 25000,
+    "stock": 7,
+    "featured": true,
+    "description": "Soto khas Pekalongan dengan kuah berbumbu tauco yang gurih dan aroma rempah yang khas.",
+    "image": "assets/images/sotoTauto.png"
+  },
+  {
+    "id": "nasi-megono",
+    "name": "Nasi Megono",
+    "category": "Menu Lokal Nusantara",
+    "price": 15000,
+    "stock": 5,
+    "featured": false,
+    "description": "Nasi hangat yang disajikan dengan megono, olahan nangka muda berbumbu kelapa khas Pekalongan.",
+    "image": "assets/images/NasiMegono.png"
+  },
+  {
+    "id": "mendoan",
+    "name": "Mendoan",
+    "category": "Menu Lokal Nusantara",
+    "price": 10000,
+    "stock": 12,
+    "featured": false,
+    "description": "Tempe tipis berbalut adonan tepung berbumbu yang digoreng setengah matang dengan tekstur lembut.",
+    "image": "assets/images/Mendoan.jpg"
+  },
+  {
+    "id": "pindang-tetel",
+    "name": "Pindang Tetel",
+    "category": "Menu Lokal Nusantara",
+    "price": 25000,
+    "stock": 6,
+    "featured": false,
+    "description": "Hidangan khas Pekalongan berupa olahan daging dengan kuah berbumbu kluwek yang gurih dan kaya rempah.",
+    "image": "assets/images/PindangTetel.png"
+  },
+  {
+    "id": "rendang",
+    "name": "Rendang",
+    "category": "Menu Lokal Nusantara",
+    "price": 35000,
+    "stock": 8,
+    "featured": false,
+    "description": "Daging sapi yang dimasak perlahan bersama santan dan rempah-rempah hingga bumbunya meresap.",
+    "image": "assets/images/Rendang.jpg"
+  }
+]

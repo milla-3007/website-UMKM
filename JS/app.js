@@ -72,6 +72,11 @@ const produkStatus = document.querySelector("#produk-status");
 const tombolFilter = document.querySelectorAll("[data-filter]");
 const areaSubkategoriKontinental = document.querySelector(".continental-categories");
 const tombolSubkategori = document.querySelectorAll("[data-subcategory]");
+const tombolFilterStok = document.querySelectorAll("[data-stock-filter]");
+
+let stokAktif = "Semua";
+let kategoriTerpilih = "Semua";
+let jenisTerpilih = "Semua";
 
 function labelKategori(produk) {
     switch (produk.kategori) {
@@ -169,6 +174,13 @@ function renderProduk(kategoriAktif = "Semua", jenisAktif = "Semua") {
     if (kategoriAktif === "Makanan Kontinental" && jenisAktif !== "Semua") {
         produkTampil = produkTampil.filter((produk) => produk.jenis === jenisAktif);
     }
+
+    if (stokAktif !== "Semua") {
+        produkTampil = produkTampil.filter(
+            (produk) => statusStok(produk.stok).label === stokAktif
+        );
+    }
+
       produkGrid.replaceChildren();
 
      if (produkTampil.length === 0) {
@@ -203,7 +215,10 @@ function renderProduk(kategoriAktif = "Semua", jenisAktif = "Semua") {
 
         tombolSubkategori.forEach((item) => item.classList.remove("is-active"));
 
-        renderProduk(kategori);
+        kategoriTerpilih = kategori;
+        jenisTerpilih = "Semua";
+
+        renderProduk(kategoriTerpilih, jenisTerpilih);  
     });
 });
 
@@ -214,7 +229,21 @@ tombolSubkategori.forEach((tombol) => {
         tombolSubkategori.forEach((item) => item.classList.remove("is-active"));
         event.currentTarget.classList.add("is-active");
 
-        renderProduk("Makanan Kontinental", jenis);
+        kategoriTerpilih = "Makanan Kontinental";
+        jenisTerpilih = jenis;
+
+        renderProduk(kategoriTerpilih, jenisTerpilih);
+    });
+});
+
+tombolFilterStok.forEach((tombol) => {
+    tombol.addEventListener("click", (event) => {
+        stokAktif = event.currentTarget.dataset.stockFilter;
+
+        tombolFilterStok.forEach ((item) => item.classList.remove("is-active"));
+        event.currentTarget.classList.add("is-active");
+
+        renderProduk(kategoriTerpilih, jenisTerpilih);
     });
 });
 
