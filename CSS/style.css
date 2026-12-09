@@ -294,6 +294,7 @@ table {
 }
 
 caption {
+    caption-side: top;
     margin-bottom: var(--space-2);
     font-weight: 700;
     text-align: left;
@@ -699,4 +700,48 @@ audio {
 
 .form-feedback.success {
   color: #166534;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--color-primary);
+    --bs-btn-border-color: var(--color-primary);
+    --bs-btn-hover-bg: var(--color-primary-strong);
+    --bs-btn-hover-border-color: var(--color-primary-strong);
+    --bs-btn-active-bg: var(--color-primary-strong);
+    --bs-btn-active-border-color: var(--color-primary-strong);
+}
+
+.product-card {
+    border-color: var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.gallery-list,
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-3);
+    align-items: start;
+}
+
+.gallery-list .media-card,
+.gallery-grid .media-card {
+    width: 100%;
+    max-width: 24rem;
+    margin: 0;
+}
+
+.gallery-list .media-card img,
+.gallery-grid .media-card img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+}
+
+.gallery-list .media-card img[src*="timLightRose"] {
+    height: auto;
+    object-fit: contain;
 }

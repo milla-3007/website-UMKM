@@ -4,8 +4,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Menu & Produk Cafe Light Rose - Website UMKM</title>
-    <link rel="stylesheet" href="CSS/style.css" />
-    <script type="module" src="JS/catalog-api.js"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/style.css"/>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -30,9 +37,22 @@
         </ul>
       </nav>
     </header>
-    <main id="konten" class="page">
-      <h1>Menu & Produk Cafe Light Rose</h1>
-      <p>Temani hari, lengkapi kerja, sempurnakan momen.</p>
+    <main id="konten" class="page container py-5">
+     <section class="row align-items-center g-4 mb-5">
+      <div class="col-md-7">
+       <h1>Menu & Produk Cafe Light Rose</h1>
+       <p>Temani hari, lengkapi kerja, sempurnakan momen.</p>
+      </div>
+
+      <div class="col-md-5">
+    <div class="p-4 rounded-4 bg-light border">
+      <strong>Cafe Light Rose</strong>
+        <p class="mb-0">
+          Ruang temu estetik untuk belajar, bekerja, dan berdiskusi.
+      </p>
+    </div>
+  </div>
+</section>
 
       <section class="product-section" aria-labelledby="produk-title">
         <div class="section-heading">
@@ -58,9 +78,8 @@
             <button type ="button" class="subcategory-button" data-subcategory="Main Course">Main Course</button>
             <button type ="button" class="subcategory-button" data-subcategory="Dessert">Dessert</button>
           </div>
-        </div>   
-
-        <div id="produk-dinamis" class="js-product-grid"></div>
+        </div>
+        <div id="produk-dinamis" class="js-product-grid row g-4"></div>
       </section>
 
      <section aria-labelledby="kategori-title">
@@ -72,48 +91,76 @@
        <li>Makanan lokal Nusantara</li>
        <li>Produk kemasan Khas</li>
      </ul>
-   </section>
-   
-    <section aria-labelledby="produk-pilihan-title">
-      <h2 id="produk-pilihan-title">Produk Pilihan</h2>
+   </section>   
+    
+<section class="mb-5" aria-labelledby="produk-pilihan-title">
+  <h2 id="produk-pilihan-title">Produk Pilihan</h2>
 
-      <div class="product-grid">
-        <article class="product-card">
-          <span class="product-badge">Terlaris</span>
-          <img src="assets/images/MinumanRoseLatte.png" alt="Rose Latte" class="product-image" width="160" height="150"/>
-          <h3>Rose Latte signature</h3>
-          <p>Kopi signature dengan cita rasa khas Cafe Light Rose.</p>
-          <div class="card-actions">
-            <a class="button" href="kontak.html">Tanya produk</a>
-            <a href="#harga-title">Lihat tabel harga</a>
+  <div class="row g-4">
+    <article class="col-md-6 col-lg-4">
+      <div class="card product-card h-100 shadow-sm">
+        <img
+          src="assets/images/MinumanRoseLatte.png"
+          class="card-img-top product-image"
+          alt="Rose Latte signature"
+        />
+        <div class="card-body d-flex flex-column gap-2">
+          <span class="badge text-bg-warning align-self-start">Terlaris</span>
+          <h3 class="h5 card-title">Rose Latte signature</h3>
+          <p class="card-text">
+            Perpaduan kopi dan rasa mawar khas Cafe Light Rose.
+          </p>
+          <div class="card-actions mt-auto d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="kontak.html">Tanya produk</a>
+            <a class="btn btn-outline-secondary" href="#harga-title">Lihat tabel harga</a>
           </div>
-        </article>
-
-        <article class="product-card">
-          <span class="product-badge">Produk Unggulan</span>
-          <img src="assets/images/KopiLRkemasan.png" alt="Light Rose Blend" class="product-image" width="160" height="150"/>
-          <h3>Light Rose Blend</h3>
-          <p>Kopi bubuk khas Cafe Light Rose dengan cita rasa istimewa 
-          yang bisa dinikmati di rumah.</p>
-          <div class="card-actions">
-            <a class="button" href="kontak.html">Tanya produk</a>
-            <a href="#harga-title">Lihat tabel harga</a>
-          </div>
-        </article>
-
-        <article class="product-card">
-          <span class="product-badge">Favorit</span>
-          <img src="assets/images/CheesecakeRose.png" alt="Cheesecake Rose" class="product-image" width="160" height="150"/>
-          <h3>Cheesecake Rose</h3>
-          <p>Hidangan penutup dengan sentuhan khas Cafe Light Rose.</p>
-          <div class="card-actions">
-            <a class="button" href="kontak.html">Tanya produk</a>
-            <a href="#harga-title">Lihat tabel harga</a>
-          </div>
-        </article>
+        </div>
       </div>
-    </section>
+    </article>
 
+    <article class="col-md-6 col-lg-4">
+      <div class="card product-card h-100 shadow-sm">
+        <img
+          src="assets/images/KopiLRkemasan.png"
+          class="card-img-top product-image"
+          alt="Light Rose Blend"
+        />
+        <div class="card-body d-flex flex-column gap-2">
+          <span class="badge text-bg-success align-self-start">Pilihan</span>
+          <h3 class="h5 card-title">Light Rose Blend</h3>
+          <p class="card-text">
+            Racikan minuman khas dengan cita rasa yang lembut.
+          </p>
+          <div class="card-actions mt-auto d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="kontak.html">Tanya produk</a>
+            <a class="btn btn-outline-secondary" href="#harga-title">Lihat tabel harga</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="col-md-6 col-lg-4">
+      <div class="card product-card h-100 shadow-sm">
+        <img
+          src="assets/images/CheesecakeRose.png"
+          class="card-img-top product-image"
+          alt="Cheesecake Rose"
+        />
+        <div class="card-body d-flex flex-column gap-2">
+          <span class="badge text-bg-danger align-self-start">Favorit</span>
+          <h3 class="h5 card-title">Cheesecake Rose</h3>
+          <p class="card-text">
+            Cheesecake dengan tampilan menarik untuk teman bersantai.
+          </p>
+          <div class="card-actions mt-auto d-flex flex-wrap gap-2">
+            <a class="btn btn-primary" href="kontak.html">Tanya produk</a>
+            <a class="btn btn-outline-secondary" href="#harga-title">Lihat tabel harga</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
 
    <section aria-labelledby="Kopi-title">
      <h2 id="Kopi-title"> Daftar Harga Menu Cafe : </h2>
@@ -356,11 +403,99 @@
      </table>
     </div>
    </section>
+
+    <section class="mt-5" aria-labelledby="faq-title">
+      <h2 id="faq-title">Pertanyaan yang Sering Diajukan</h2>
+
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faqOne"
+              aria-expanded="true"
+              aria-controls="faqOne"
+            >
+              Apa saja menu favorit Cafe Light Rose?
+            </button>
+          </h3>
+          <div
+            id="faqOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              Menu favorit Cafe Light Rose antara lain Rose Latte,
+              Light Rose Blend, dan Cheesecake Rose.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faqTwo"
+              aria-expanded="false"
+              aria-controls="faqTwo"
+            >
+              Bagaimana cara memesan produk?
+            </button>
+          </h3>
+          <div
+            id="faqTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              Pemesanan dapat dilakukan dengan menghubungi Cafe Light Rose
+              melalui halaman Kontak.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#faqThree"
+              aria-expanded="false"
+              aria-controls="faqThree"
+            >
+              Kapan Cafe Light Rose buka?
+            </button>
+          </h3>
+          <div
+            id="faqThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#faqAccordion"
+          >
+            <div class="accordion-body">
+              Cafe Light Rose buka setiap hari pukul 08.00–21.00.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
  <footer class="site-footer">
       <p>&copy; 2026 Cafe Light Rose. info Reservasi & pemesanan Hubungi nomor yang tertera dikontak.</p>
     </footer>
 
     <script src="JS/navbar.js"></script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      defer
+      ></script>
+
+   <script type="module" src="JS/catalog-api.js"></script>
 </body>
 </html>
