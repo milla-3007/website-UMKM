@@ -247,4 +247,6 @@ tombolFilterStok.forEach((tombol) => {
     });
 });
 
-renderProduk();
+if (produkGrid && produkStatus) {
+    renderProduk();
+}

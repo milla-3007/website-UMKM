@@ -63,7 +63,7 @@
           <p id="produk-unggulan">Produk unggulan akan muncul setelah dimuat.</p>
 
         </div>
-        <div class="filter-bar" aria-label="Filter kategori produk">
+        <div class="filter-bar" role="group" aria-label="Filter kategori produk">
           <button type="button" class="filter-button is-active" data-filter="Semua">Semua</button>
           <button type="button" class="filter-button" data-filter="Minuman Kopi">Minuman Kopi</button>
           <button type="button" class="filter-button" data-filter="Minuman Non-kopi">Minuman Non-kopi</button>
@@ -168,7 +168,7 @@
     <div class="table-scroll" role="region"
        aria-labelledby="kopi-caption" tabindex="0">
      <table>
-      <caption>Menu Kopi signature </caption>
+      <caption id="kopi-caption">Menu Kopi signature </caption>
 
       <thead>
         <tr>
@@ -179,7 +179,7 @@
 
       <tbody>
         <tr>
-          <td scope="row">Rose Latte</td>
+          <th scope="row">Rose Latte</th>
           <td>Rp 35.000</td>
         </tr>
         <tr>
@@ -373,7 +373,7 @@
     <h2 id="harga-title">Produk Kemasan Khas</h2>
         
     <div class="table-scroll" role="region" 
-      aria-labelledby="lokal-caption" tabindex="0">
+      aria-labelledby="kemasan-caption" tabindex="0">
     <table>
      <caption id="kemasan-caption">Daftar harga produk kemasan khas Cafe Light Rose</caption>
      <thead>
