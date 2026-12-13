@@ -58,7 +58,7 @@ function createEmptyState() {
 
 function createProductCard(product) {
     const card = document.createElement("article");
-    card.className = "product-card";
+    card.className = "js-product-card";
 
     if (product.image) {
         const gambar = document.createElement("img");
@@ -85,6 +85,7 @@ function createProductCard(product) {
 
     const harga = document.createElement("p");
     harga.textContent = `Rp${product.price.toLocaleString("id-ID")}`;
+    harga.className = "price";
 
     const stok = document.createElement("p");
     stok.textContent = product.stock === 0

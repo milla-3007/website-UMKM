@@ -58,12 +58,6 @@ function muatPreferensi() {
     const preferensi = JSON.parse(tersimpan);
 
     document.querySelector("#menu-produk").value = preferensi.menu ?? "";
-
-    const topik = document.querySelector(
-      `input[name="topik"][value="${preferensi.topik}"]`
-    );
-
-    if (topik) topik.checked = true;
   } catch (error) {
     console.warn("Preferensi tidak valid.", error);
     localStorage.removeItem(STORAGE_KEY);

@@ -19,7 +19,7 @@
     "stock": 0,
     "featured": false,
     "description": "Minuman kopi dingin dengan manis aren yang seimbang.",
-    "image": "assets/images/ColdBrewAren.jpg"
+    "image": "assets/images/ColdBrewAren.webp"
   },
   {
     "id": "caramel-macchiato",
@@ -163,7 +163,7 @@
     "stock": 12,
     "featured": false,
     "description": "Hidangan kontinental, terbuat dari ayam yang disajikan dengan Saus Béchamel.",
-    "image": "assets/images/ChikenMaryland.png"
+    "image": "assets/images/ChikenMaryland.webp"
   },
   {
     "id": "beef-steak",
@@ -207,7 +207,7 @@
     "stock": 1,
     "featured": false,
     "description": "Kue keju bertekstur lembut dan creamy dengan sentuhan aroma mawar.",
-    "image": "assets/images/CheesecakeRose.png"
+    "image": "assets/images/CheesecakeRose.webp"
   },
   {
     "id": "chocolate-brownies",

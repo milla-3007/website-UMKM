@@ -46,13 +46,37 @@ https://milla-3007.github.io/website-UMKM/
 
 ## Catatan Quality Assurance
 
-## Catatan Quality Assurance
+Pengujian kualitas website dilakukan menggunakan Nu HTML Checker, W3C CSS Validator, pengujian manual, dan Lighthouse pada Google Chrome dengan konfigurasi Mobile.
 
-- HTML: Seluruh lima halaman telah diperiksa menggunakan Nu HTML Checker.
-- CSS: Pemeriksaan W3C CSS Validator berhasil tanpa error.
-- Keyboard: Navigasi dan interaksi menggunakan keyboard telah diuji.
-- Responsive: Tampilan website telah diperiksa pada perangkat mobile, tablet, dan desktop.
+### Hasil Pengujian:
+
+- HTML: Seluruh lima halaman telah diperiksa menggunakan Nu HTML Checker tanpa error maupun warning.
+-  CSS: Pemeriksaan W3C CSS Validator berhasil tanpa error.
+-  Keyboard Accessibility: Navigasi dan elemen interaktif telah diuji menggunakan keyboard.
+- Responsive Design: Tampilan website telah diperiksa pada perangkat mobile, tablet, dan desktop.
 - Console: Tidak ditemukan error maupun warning dari kode proyek setelah perbaikan.
 - Network: File HTML, CSS, JavaScript, gambar, dan JSON berhasil dimuat.
 - Application: Preferensi kontak berhasil disimpan menggunakan localStorage.
-- Lighthouse: Hasil pengujian akan dicatat setelah pemeriksaan dilakukan.
+- Lighthouse: Pengujian dilakukan pada lima halaman dengan konfigurasi Mobile.
+
+| Halaman | Performance | Accessibility | Best Practices | SEO |
+|---|---:|---:|---:|---:|
+| Beranda | 88 | 100 | 96 | 91 |
+| Tentang | 100 | 100 | 96 | 91 |
+| Produk | 93 | 100 | 96 | 91 |
+| Galeri | 100 | 100 | 96 | 91 |
+| Kontak | 100 | 100 | 96 | 90 |
+
+### Optimasi yang Dilakukan
+
+Beberapa gambar berukuran besar dikonversi ke format WebP menggunakan Squoosh untuk mengurangi ukuran file dan mempercepat pemuatan halaman.
+
+Perbandingan skor Performance sebelum dan sesudah optimasi:
+
+| Halaman | Sebelum | Sesudah |
+|---|---:|---:|
+| Beranda | 75 | 88 |
+| Tentang | 75 | 100 |
+| Produk | 74 | 93 |
+
+Seluruh halaman memperoleh Accessibility 100 dan Best Practices 96.
